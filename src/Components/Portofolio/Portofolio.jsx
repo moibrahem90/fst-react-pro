@@ -13,39 +13,39 @@ const Portofolio = () => {
         </div>
 <div className="row g-3  p-4">
   <div className="col-md-4 plus  position-relative  ">
-    <img src="./poert1 (1).png" alt=""  className='w-100'/>
+    <img src="./photos/poert1 (1).png" alt=""  className='w-100'/>
 
       <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-1">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>
   </div>
   <div className="col-md-4 plus position-relative">
-    <img src="./port2.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-2"className='w-100'/>
+    <img src="./photos/port2.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-2"className='w-100'/>
      <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-2">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>
   </div>
   <div className="col-md-4 plus position-relative">
-    <img src="./port3.png" alt=""data-bs-toggle="modal" data-bs-target="#exampleModal-3" className='w-100'/>
+    <img src="./photos/port3.png" alt=""data-bs-toggle="modal" data-bs-target="#exampleModal-3" className='w-100'/>
      <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-3">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>
   </div>
   <div className="col-md-4 plus  position-relative">
-    <img src="./poert1 (1).png" alt=""  className='w-100'/>
+    <img src="./photos/poert1 (1).png" alt=""  className='w-100'/>
 
       <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-4">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>
   </div>
   <div className="col-md-4 plus position-relative">
-    <img src="./port2.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-5"className='w-100'/>
+    <img src="./photos/port2.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-5"className='w-100'/>
      <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-5">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>
   </div>
   <div className="col-md-4 plus position-relative">
-    <img src="./port3.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-6"className='w-100'/>
+    <img src="./photos/port3.png" alt="" data-bs-toggle="modal" data-bs-target="#exampleModal-6"className='w-100'/>
      <div className="layer   h-100  d-flex justify-content-center align-items-center"data-bs-toggle="modal" data-bs-target="#exampleModal-6">
       <i class="fa-solid fa-plus plus text-white"></i>
       </div>

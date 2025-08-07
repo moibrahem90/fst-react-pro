@@ -12,7 +12,7 @@ const Home = () => {
     <section className=" vh-100 d-flex  flex-column  justify-content-center   align-items-center text-white ">
       <div className=" text-center ">
         <div className=" ">
-        <img src="./Untitled.png" alt="" />
+        <img src=" ./photos/Untitled.png " alt="" />
         </div>
         <h1 className='p-1 roboto'>START FRAMEWORK</h1>
         <div className='line m-auto'>
