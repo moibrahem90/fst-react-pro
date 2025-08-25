@@ -57,7 +57,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./poert1 (1).png" alt="" className='w-100' />
+                <img src="./photos/poert1 (1).png" alt="" className='w-100' />
               </div>
             </div>
           </div>
@@ -66,7 +66,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./port2.png" alt="" className='w-100'/>
+                <img src="./photos/port2.png" alt="" className='w-100'/>
               </div>
             </div>
           </div>
@@ -75,7 +75,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./port3.png" alt="" className='w-100'/>
+                <img src="./photos/port3.png" alt="" className='w-100'/>
               </div>
             </div>
           </div>
@@ -84,7 +84,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./poert1 (1).png" alt="" className='w-100'/>
+                <img src="./photos/poert1 (1).png" alt="" className='w-100'/>
               </div>
             </div>
           </div>
@@ -93,7 +93,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./port2.png" alt="" className='w-100'/>
+                <img src="./photos/port2.png" alt="" className='w-100'/>
               </div>
             </div>
           </div>
@@ -102,7 +102,7 @@ const Portofolio = () => {
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-body">
-                <img src="./port3.png" alt=""className='w-100' />
+                <img src="./photos/port3.png" alt=""className='w-100' />
               </div>
             </div>
           </div>
